@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Visualization Studio | Портфолио</title>
+    
+    <!-- Оптимизированное подключение шрифтов без блокировки рендеринга -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Подключаем внешние стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow" aria-hidden="true"></div>
+
+    <!-- НАВИГАЦИЯ -->
+    <header>
+        <div class="logo">STUDIO<span>.</span>3D</div>
+        <nav>
+            <ul>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+        <section class="hero" id="home">
+            <span class="hero-subtitle">Архитектурная 3D визуализация</span>
+            <h1 class="hero-title">Создаю фотореалистичные пространства с атмосферой <em>премиум-класса</em></h1>
+            <a href="#portfolio" class="btn">Смотреть проекты</a>
+        </section>
+
+        <!-- ПОРТФОЛИО -->
+        <section id="portfolio">
+            <div class="section-header">
+                <span class="section-num">01 // PROJECTS</span>
+                <h2 class="section-title">Избранные Работы</h2>
+            </div>
+
+            <!-- Сетка пустая, данные прилетят из JSON через JS -->
+            <div class="portfolio-grid" id="portfolio-grid"></div>
+        </section>
+
+        <!-- О СТУДИИ -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <span class="section-num">02 // PROFILE</span>
+                <h2 class="section-title">Искусство детализации</h2>
+            </div>
+
+            <div class="about-container">
+                <div class="about-text">
+                    <p>Привет. Я занимаюсь профессиональной 3D-визуализацией интерьеров и экстерьеров. Моя главная цель — не просто создать красивую картинку, а передать <strong>физику материалов, тонкую игру света</strong> и реальное ощущение пространства еще до начала строительства.</p>
+                    <p>Я сотрудничаю с ведущими дизайнерами и архитекторами, превращая сложные чертежи в фотореалистичные кадры, которые продают идеи и вдохновляют клиентов.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <span class="stat-num">30+</span>
+                        <span class="stat-label">Успешных проектов</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">99%</span>
+                        <span class="stat-label">Точность симуляции ткани/света</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">Blender</span>
+                        <span class="stat-label">Основной инструмент</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">4K</span>
+                        <span class="stat-label">Стандарт разрешения</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section id="contact">
+            <div class="section-header">
+                <span class="section-num">03 // INQUIRIES</span>
+                <h2 class="section-title">Обсудить проект</h2>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p>Есть идея, которая ждет визуального воплощения? Напиши мне, и мы создадим что-то исключительное.</p>
+                    <ul class="contact-details">
+                        <li>
+                            <span>Локация</span>
+                            Бишкек, Кыргызстан (Доступен для работы по всему миру)
+                        </li>
+                        <li>
+                            <span>Email</span>
+                            <a href="mailto:visual@studio3d.com">visual@studio3d.com</a>
+                        </li>
+                        <li>
+                            <span>Социальные сети</span>
+                            <a href="#" target="_blank">Behance</a> &nbsp;·&nbsp; <a href="#" target="_blank">Instagram</a> &nbsp;·&nbsp; <a href="#" target="_blank">WhatsApp</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <p>&copy; 2026 STUDIO.3D. Все права защищены.</p>
+        <p>Designed with elegance</p>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО (LIGHTBOX) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть модальное окно">&times;</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+    </div>
+
+    <!-- Подключаем логику в самом конце body -->
+    <script src="main.js"></script>
+</body>
+</html>a
